@@ -1,0 +1,6 @@
+@Catalogo_HostAddress = http://localhost:5246
+
+
+Accept: application/json
+
+###
